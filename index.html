@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Cards</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body
+    class="bg-gradient-to-br from-gray-900 to-black min-h-screen p-6 text-white"
+  >
+    <!-- Refresh Button -->
+    <div class="max-w-7xl mx-auto mb-6">
+      <button
+        class="primary-btn group flex items-center gap-2 bg-indigo-600/20 border border-indigo-500/30 px-5 py-2.5 rounded-full text-indigo-400 font-medium hover:bg-indigo-600 hover:text-white transition shadow-lg"
+      >
+        <!-- Refresh Icon -->
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          class="w-5 h-5 group-hover:rotate-180 transition-transform duration-500"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M4 4v6h6M20 20v-6h-6M5 19a9 9 0 0014-7M19 5a9 9 0 00-14 7"
+          />
+        </svg>
+
+        Refresh Now
+      </button>
+    </div>
+
+    <!-- Cards Wrapper -->
+    <div
+      id="cardContainer"
+      class="max-w-7xl mx-auto grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3"
+    >
+      <!-- User Card -->
+      <!-- <div
+        class="bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-6 shadow-xl hover:scale-[1.02] transition"
+      >
+        <div class="flex items-center gap-4">
+          <img
+            src="https://randomuser.me/api/portraits/men/32.jpg"
+            class="w-16 h-16 rounded-full border-2 border-indigo-500"
+          />
+
+          <div>
+            <h2 class="text-lg font-semibold">Rahul Sharma</h2>
+            <p class="text-sm text-gray-400">rahul@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="my-4 border-t border-white/10"></div>
+
+        <div class="space-y-2 text-sm">
+          <p class="flex justify-between">
+            <span class="text-gray-400">Gender</span>
+            <span>Male</span>
+          </p>
+          <p class="flex justify-between">
+            <span class="text-gray-400">User ID</span>
+            <span>#USR1023</span>
+          </p>
+          <p class="flex justify-between">
+            <span class="text-gray-400">DOJ</span>
+            <span>12 Aug 2024</span>
+          </p>
+        </div>
+      </div> -->
+    </div>
+
+<script src="script.js"></script>
+  </body>
+</html>
